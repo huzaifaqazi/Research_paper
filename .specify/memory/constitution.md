@@ -1,55 +1,38 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Research Paper on AI-Native Software Development Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Accuracy through primary source verification
+Every factual claim MUST be directly verifiable against its primary source. Secondary sources are permissible only when primary sources are inaccessible, with explicit justification. The intent is to eliminate misinterpretations and ensure the highest level of factual precision.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Clarity for academic audience (computer science background)
+All content MUST be written with a target audience of computer science academics in mind. This implies a balance of technical depth and clear, unambiguous language. Jargon should be used precisely and defined where necessary. The goal is maximum comprehensibility and intellectual rigor for domain experts.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Reproducibility (all claims cited and traceable)
+All data, methodologies, and findings presented MUST be reproducible. This requires meticulous citation of all sources, including specific page numbers, sections, or timestamps where applicable. Any experimental results MUST include sufficient detail for independent replication. The aim is to establish a foundation of trust and scientific integrity.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Rigor (peer-reviewed sources preferred)
+The research MUST prioritize peer-reviewed academic sources (journals, conferences, reputable pre-print servers) for evidence and background. Non-peer-reviewed sources (blogs, corporate whitepapers) may be used sparingly for context or emerging trends, but NEVER as primary evidence for core arguments. This ensures the highest standard of academic rigor.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+## Key Standards
 
-### [PRINCIPLE_6_NAME]
+- All factual claims MUST be traceable to specific sources.
+- Citation format: APA style, 7th edition.
+- Source types: Minimum 50% of all cited sources MUST be peer-reviewed articles.
+- Plagiarism check: 0% tolerance for plagiarism; all submissions MUST pass pre-submission checks.
+- Writing clarity: Flesch-Kincaid grade level MUST be between 10 and 12.
 
+## Constraints
 
-[PRINCIPLE__DESCRIPTION]
+- Word count: The final paper MUST be between 5,000 and 7,000 words.
+- Minimum 15 unique sources MUST be cited.
+- Format: Final submission MUST be a PDF with all citations embedded.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Success Criteria
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- All claims have been verified against their original sources.
+- Zero instances of plagiarism detected by automated tools and manual review.
+- The paper successfully passes a fact-checking review by an independent party.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
-
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+This Constitution supersedes all other project practices. Amendments require a formal proposal, documentation of rationale, approval by lead researchers, and a clear migration plan for any dependent artifacts. Compliance will be verified during all review stages. All contributing authors MUST adhere to these principles.
